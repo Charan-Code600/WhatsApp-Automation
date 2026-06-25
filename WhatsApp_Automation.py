@@ -2,8 +2,6 @@
 
 
 
-
-
 import os
 import pandas as pd
 from datetime import datetime
@@ -53,10 +51,10 @@ while True:
             if confirm == "yes":
                 for i, row in df.iterrows():
                     try:
-                        pywhatkit.sendwhatmsg(str(row["Phone"]), message, hour, minute)
+                        pywhatkit.sendwhatmsg(str(row["Number"]), message, hour, minute)
                         print(f"✅ Message sent to {row['Name']}!")
                         with open("history.txt", "a") as f:
-                            f.write(f"Date: {datetime.now()} | To: {row['Phone']} | Message: {message}\n")
+                            f.write(f"Date: {datetime.now()} | To: {row['Number']} | Message: {message}\n")
                     except Exception as e:
                         print(f"❌ Error: {e}")
             else:
@@ -84,3 +82,8 @@ while True:
 
     else:
         print("❌ Invalid Option!")
+
+
+
+
+
