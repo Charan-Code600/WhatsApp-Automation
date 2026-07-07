@@ -55,4 +55,6 @@ Rahul,+919XXXXXXXXX
 
 ## Author
 
-Charan | Python Developer
+Charan Aade | Python Developer
+
+
