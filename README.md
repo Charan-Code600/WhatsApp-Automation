@@ -77,7 +77,7 @@ Rahul,+919123456780
 
 ## Author
 
-Charan Aade | Python Developer
+**Charan Aade | Python Developer**
 
 
 
