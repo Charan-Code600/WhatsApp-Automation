@@ -11,7 +11,13 @@
 </div>
 
 
+<!-- ==================== Tagline ==================== -->
 
+<div align="center">
+
+### A command-line tool that sends WhatsApp messages through WhatsApp Web, one number at a time or in bulk from a CSV file, with timed sending, a confirmation step and a history log.
+
+</div>
 
 
 
