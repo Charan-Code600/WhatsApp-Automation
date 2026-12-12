@@ -2,6 +2,53 @@
 
 
 
+
+<!-- ==================== ANIMATED BANNER ==================== -->
+
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0f2027,100:2c5364&height=160&section=header&text=WhatsApp%20Automation&fontSize=44&fontColor=FFB800&animation=scaleIn&fontAlignY=42&desc=Python%20%7C%20pywhatkit%20%7C%20CSV&descSize=18&descAlignY=68" width="100%"/>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # 📱 WhatsApp Automation
 
 A Python tool to send WhatsApp messages automatically — one at a time or in bulk from a CSV file — using `pywhatkit`.
