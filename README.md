@@ -42,7 +42,28 @@
 </p>
 
 
+<!-- ==================== Badges ==================== -->
 
+<div align="center">
+
+# $\textsf{\color{#FFB800}{Badges}}$
+
+</div>
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Dependencies](https://img.shields.io/badge/Dependencies-pywhatkit%20%2B%20pandas-25D366?style=for-the-badge)
+![Interface](https://img.shields.io/badge/Interface-CLI-2B2B2B?style=for-the-badge&logo=gnubash&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Complete-FFB800?style=for-the-badge)
+
+</div>
+
+<!-- ==================== GLOWING DIVIDER ==================== -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=1200" width="100%" />
+</p>
 
 
 
