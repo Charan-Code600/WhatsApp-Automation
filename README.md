@@ -103,7 +103,9 @@
 [![10 Author](https://img.shields.io/badge/10-Author-FFB800?style=for-the-badge&labelColor=1a1a2e)](#author)
 
 
-
+</td></tr>
+</table>
+</div>
 
 
 
