@@ -122,7 +122,11 @@
 
 ![1 Overview](https://img.shields.io/badge/1-Overview-FFB800?style=for-the-badge&labelColor=1a1a2e)
 
+<div align="center">
 
+### Sending the same WhatsApp message to many people, or at a chosen time, means a lot of repeated tapping. This project does it from the terminal: you enter numbers (or load them from a CSV file), write a message, pick a time and confirm, and the program uses WhatsApp Web to send each message in turn while keeping a log of what was sent. It was built to practise using a third-party library, reading CSV files with pandas, working with time calculations and validating input.
+
+</div>
 
 
 
