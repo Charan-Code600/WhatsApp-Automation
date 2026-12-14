@@ -129,6 +129,11 @@
 </div>
 
 
+<!-- ==================== GLOWING DIVIDER ==================== -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=1200" width="100%" />
+</p>
 
 
 
@@ -146,96 +151,4 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-# 📱 WhatsApp Automation
-
-A Python tool to send WhatsApp messages automatically — one at a time or in bulk from a CSV file — using `pywhatkit`.
-
-## Features
-
-- 📩 Send a message to one or more numbers manually
-- 📁 Send bulk messages to contacts from a CSV file
-- ✅ Confirmation prompt before sending
-- ⏰ Schedule message timing (hour and minute)
-- 🛡️ Automatic safety buffer — if the chosen time is too close to the current time, it's automatically pushed a couple of minutes ahead so WhatsApp Web has time to load
-- 🔁 Automatic spacing between multiple messages — each contact is scheduled 2 minutes apart to avoid conflicts
-- 📞 Phone number validation — numbers must include the country code (e.g. `+91...`)
-- 📅 Every message is logged with date and time
-- 📜 View message history
-- 🗑️ Clear message history
-- ⚠️ Input validation and error handling throughout (invalid numbers, invalid times, missing files are all handled safely)
-
-## Requirements
-
-```bash
-pip install pywhatkit pandas
-```
-
-- Google Chrome (pywhatkit opens WhatsApp Web in Chrome)
-- An active internet connection
-- WhatsApp Web must already be logged in on that browser
-
-## How to Run
-
-```bash
-python whatsapp_automation.py
-```
-
-## How to Use
-
-1. Run the program.
-2. Choose **1** to send a message manually, or **2** to send bulk messages from a CSV file.
-3. Enter phone number(s) **with country code** (e.g. `+919876543210`) and your message.
-4. Enter the hour (0-23) and minute (0-59) you'd like to send at.
-   - If that time is too close to the current time, the tool automatically pushes it a couple of minutes ahead — you don't need to worry about exact timing.
-5. Confirm with `yes` to send.
-6. Chrome will open WhatsApp Web automatically and send the message(s) at the scheduled time.
-
-**Note:** When sending to multiple contacts, each one is automatically scheduled 2 minutes after the previous one, so messages don't overlap or fail.
-
-## CSV Format
-
-For bulk messaging (Option 2), `contacts.csv` must have these exact column names:
-
-```
-Name,Number
-John,+919876543210
-Rahul,+919123456780
-```
-
-- `Number` must include the country code (starting with `+`).
-- Rows with an invalid number format are skipped automatically, with a message telling you which one.
-
-## Important
-
-- Keep the browser window open until the message finishes sending — don't close it.
-- Don't use your PC for a few seconds while a message is being sent (it needs the active tab).
-- Works only on your local machine — this is not a cloud/server tool.
-
-## Technologies Used
-
-- Python
-- pywhatkit
-- pandas
-- os
-- datetime
-
-## Author
-
-**Charan Aade | Python Developer**
-
-
-🔗 [GitHub](https://github.com/Charan-Code600)
 
