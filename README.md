@@ -148,7 +148,78 @@
 </div>
 
 
+```
 
+           ╔══════════════════════════════════╗
+           ║     WHATSAPP AUTOMATION TOOL     ║
+           ╚══════════════════════════════════╝
+
+**********************************************************
+
+        Send Message                    Enter  →  1
+        Send to CSV Contacts            Enter  →  2
+        View History                    Enter  →  3
+        Clear History                   Enter  →  4
+        Exit                            Enter  →  5
+
+***********************************************************
+
+
+Choose: 1
+How many contacts? : 1
+Enter Phone Number 1 (with country code, e.g. +91...): 919876500001
+❌ Invalid phone number! Must start with + and contain only digits.
+❌ No valid contacts entered.
+
+Choose: 1
+How many contacts? : 1
+Enter Phone Number 1 (with country code, e.g. +91...): +919876500001
+Enter Message: hello
+Send at Hour (0-23): 8
+Send at Minute (0-59): 18
+⚠️  Scheduled time is too close to now — pushing ahead for safety.
+Send 1 message(s)? (yes/no): yes
+In 92 Seconds WhatsApp will open and after 15 Seconds Message will be Delivered!
+✅ Message 1 Scheduled for 08:19!
+
+Choose: 1
+How many contacts? : 1
+Enter Phone Number 1 (with country code, e.g. +91...): +919876500001
+Enter Message: hello
+Send at Hour (0-23): 8
+Send at Minute (0-59): 21
+⚠️  Scheduled time is too close to now — pushing ahead for safety.
+Send 1 message(s)? (yes/no): no
+❌ Message Cancelled!
+
+Choose: 2
+Enter Message: hello
+Send at Hour (0-23): 8
+Send at Minute (0-59): 22
+⚠️  Scheduled time is too close to now — pushing ahead for safety.
+Send to 1 contact(s)? (yes/no): yes
+❌ Skipped charan: invalid number format (919876500001)
+
+Choose: 2
+Enter Message: hello
+Send at Hour (0-23): 8
+Send at Minute (0-59): 23
+⚠️  Scheduled time is too close to now — pushing ahead for safety.
+Send to 1 contact(s)? (yes/no): yes
+In 51 Seconds WhatsApp will open and after 15 Seconds Message will be Delivered!
+✅ Message scheduled for charan at 08:23!
+
+Choose: 3
+Date: 2026-12-12 08:19:01.028909 | To: +919876500001 | Message: hello
+Date: 2026-12-12 08:23:01.001358 | To: +919876500001 | Message: hello
+
+
+Choose: 4
+✅ History cleared!
+
+Choose: 5
+👋 Bye!
+```
 
 
 
