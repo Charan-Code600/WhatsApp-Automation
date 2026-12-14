@@ -137,7 +137,15 @@
 
 
 
+<!-- ==================== Demo ==================== -->
 
+<a id="demo"></a>
+
+![2 Demo](https://img.shields.io/badge/2-Demo-FFB800?style=for-the-badge&labelColor=1a1a2e)
+
+<div align="center">
+<i>Real output from one session: a number without a country code is rejected, the safety buffer moves a too-close time ahead, a send is cancelled, two messages are sent to the author's own number (one typed in, one from the CSV file), then the history is viewed and cleared. The first CSV attempt skipped the contact because its number had no <code>+</code>; after the CSV was fixed, the second attempt sent. Phone numbers are replaced with a fake number, and everything else is exactly as it appeared.</i>
+</div>
 
 
 
