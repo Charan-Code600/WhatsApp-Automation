@@ -237,6 +237,24 @@ Choose: 5
 
 
 
+<div align="center">
+
+| Feature | What it does |
+|:--|:--|
+| 📩 **Manual Messages** | Enter one or more numbers, each with its own message |
+| 📁 **Bulk from CSV** | Sends one message to every contact listed in `contacts.csv` |
+| ⏰ **Timed Sending** | Choose the hour and minute (today) at which sending starts |
+| 🛡️ **Safety Buffer** | A time that is too close or already passed is moved about 2 minutes ahead, so WhatsApp Web has time to load |
+| 🔁 **Automatic Spacing** | When there are several contacts, each message is scheduled 2 minutes after the previous one |
+| ✅ **Confirmation First** | Shows how many messages will be sent and asks for `yes` before sending |
+| 📞 **Number Validation** | A number must start with `+` and a country code and contain digits only. Bad CSV rows are skipped with a message |
+| 📜 **History Log** | Every message is logged to `history.txt` with date and time, and can be viewed or cleared from the menu |
+
+</div>
+
+
+
+
 
 
 
