@@ -268,7 +268,18 @@ Choose: 5
 
 
 
+<div align="center">
 
+| Layer | Technology | Used for |
+|:------|:-----------|:---------|
+| **Language** | ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white) | Core logic and the command-line menu |
+| **Library** | ![pywhatkit](https://img.shields.io/badge/pywhatkit-25D366?style=flat-square&logo=whatsapp&logoColor=white) | Opening WhatsApp Web and sending the message |
+| **Library** | ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) | Reading `contacts.csv` |
+| **Standard Library** | ![Standard Library](https://img.shields.io/badge/Standard%20Library-4B8BBE?style=flat-square) | `os` for file checks, `datetime` for time calculations |
+| **Storage** | ![Text and CSV](https://img.shields.io/badge/Storage-history.txt%20%7C%20contacts.csv-2B2B2B?style=flat-square) | The message log and the contact list |
+| **Concepts** | Functions · Loops · Input validation · Time calculations · File handling · Exception handling | Practised throughout the program |
+
+</div>
 
 
 
