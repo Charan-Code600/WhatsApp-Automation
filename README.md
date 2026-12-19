@@ -349,6 +349,29 @@ If `python` is not recognised on your system, use `python3 whatsapp_automation.p
 <div align="center">
 
 
+| Step | What to do |
+|:----:|:-----------|
+| 1 | Run the program. A menu with five options appears |
+| 2 | Enter `1` to type numbers and messages yourself, or `2` to send one message to everyone in `contacts.csv` |
+| 3 | For option 1, enter how many contacts, then each number (with the `+` country code) and its message. For option 2, enter the message |
+| 4 | Enter the hour (0-23) and minute (0-59). If that time is too close or already passed, the program moves it ahead for you |
+| 5 | Confirm with `yes` (or cancel with `no`) |
+| 6 | WhatsApp Web opens and each message is sent, 2 minutes apart. Do not touch the computer until it finishes |
+| 7 | Enter `3` to view the history, `4` to clear it, or `5` to exit |
+
+</div>
+
+**Format of `contacts.csv`** (needed for option 2; you create it yourself):
+
+```csv
+Name,Number
+Test User,+919876500001
+Rahul Sharma,+919876500002
+```
+
+Every number must start with `+` and the country code. A row with a different format is skipped, and the program tells you which one.
+
+> **Good to know:** Sending is scheduled for today only. A message is written to the history when the program hands it to WhatsApp Web, which does not confirm delivery.
 
 
 
