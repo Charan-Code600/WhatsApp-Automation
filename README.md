@@ -374,7 +374,11 @@ Every number must start with `+` and the country code. A row with a different fo
 > **Good to know:** Sending is scheduled for today only. A message is written to the history when the program hands it to WhatsApp Web, which does not confirm delivery.
 
 
+<!-- ==================== GLOWING DIVIDER ==================== -->
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=1200" width="100%" />
+</p>
 
 
 
