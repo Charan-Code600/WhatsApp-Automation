@@ -300,4 +300,53 @@ Choose: 5
 <div align="center">
 
 
+**Requirements:** Python 3.x, the `pywhatkit` and `pandas` libraries, a web browser with WhatsApp Web logged in, and an internet connection.
+
+</div>
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/Charan-Code600/WhatsApp-Automation.git
+
+# 2. Open the project folder
+cd WhatsApp-Automation
+
+# 3. Install the libraries
+pip install pywhatkit pandas
+
+# 4. Run the program
+python whatsapp_automation.py
+```
+
+<div align="center">
+
+If `python` is not recognised on your system, use `python3 whatsapp_automation.py` instead.
+
+</div>
+
+> [!IMPORTANT]
+> Before you run it, open `web.whatsapp.com` in your browser and log in by scanning the QR code. This program sends **real messages**, so test it with your own number first.
+
+> **Note:** `pywhatkit` opens WhatsApp Web in your default browser and types into the active tab. Keep the browser open and do not use the mouse or keyboard while a message is being sent. It works only on your own computer, not on a server.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
