@@ -388,7 +388,15 @@ Every number must start with `+` and the country code. A row with a different fo
 <a id="project-structure"></a>
 
 
+![7 Project Structure](https://img.shields.io/badge/7-Project%20Structure-FFB800?style=for-the-badge&labelColor=1a1a2e)
 
+```text
+WhatsApp-Automation/
+├── whatsapp_automation.py   # Main program
+├── contacts.csv             # Your contact list for bulk sending (you create it, not in the repository)
+├── history.txt              # Created automatically when a message is sent (not in the repository)
+└── README.md                # Project documentation
+```
 
 
 
