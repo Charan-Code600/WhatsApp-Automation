@@ -412,6 +412,12 @@ WhatsApp-Automation/
 ![8 Key Highlights](https://img.shields.io/badge/8-Key%20Highlights-FFB800?style=for-the-badge&labelColor=1a1a2e)
 
 
+- **Safe timing:** a time that is too close, or already past, is moved ahead automatically instead of failing
+- **Confirmation before sending:** the number of messages is shown and nothing is sent without `yes`
+- **Spaced messages:** each contact is scheduled 2 minutes after the previous one, so messages do not collide
+- **Number checks:** only numbers with a `+` country code are accepted, and a bad CSV row is skipped with the contact's name shown
+- **Full log:** every message is saved with its date, time, number and text
+- **Clean inputs:** the contact count, hour and minute are asked again until they are valid
 
 
 
