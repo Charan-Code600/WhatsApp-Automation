@@ -420,7 +420,11 @@ WhatsApp-Automation/
 - **Clean inputs:** the contact count, hour and minute are asked again until they are valid
 
 
+<!-- ==================== GLOWING DIVIDER ==================== -->
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=1200" width="100%" />
+</p>
 
 
 
