@@ -442,7 +442,11 @@ WhatsApp-Automation/
 - [ ] Show a clear message when `contacts.csv` is damaged or cannot be read
 
 
+<!-- ==================== GLOWING DIVIDER ==================== -->
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=1200" width="100%" />
+</p>
 
 
 
