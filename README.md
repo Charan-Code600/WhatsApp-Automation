@@ -435,6 +435,11 @@ WhatsApp-Automation/
 ![9 Future Improvements](https://img.shields.io/badge/9-Future%20Improvements-FFB800?style=for-the-badge&labelColor=1a1a2e)
 
 
+- [ ] Ask for confirmation before clearing the history
+- [ ] Allow scheduling for a later date, not only today
+- [ ] Personalise bulk messages with each contact's name
+- [ ] Reject an empty message
+- [ ] Show a clear message when `contacts.csv` is damaged or cannot be read
 
 
 
