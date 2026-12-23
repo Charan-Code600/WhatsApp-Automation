@@ -10,7 +10,6 @@
   <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0f2027,100:2c5364&height=160&section=header&text=WhatsApp%20Automation&fontSize=44&fontColor=FFB800&animation=scaleIn&fontAlignY=42&desc=Python%20%7C%20pywhatkit%20%7C%20CSV&descSize=18&descAlignY=68" width="100%"/>
 </div>
 
-
 <!-- ==================== Tagline ==================== -->
 
 <div align="center">
@@ -19,7 +18,6 @@
 
 </div>
 
-
 <!-- ==================== GLOWING DIVIDER ==================== -->
 
 <p align="center">
@@ -27,13 +25,11 @@
 </p>
 
 
-
 <!-- ==================== Open to Freelance Work ==================== -->
 
 <p align="center">
     <img src="https://img.shields.io/badge/Status-Open%20to%20Freelance%20Work-brightgreen?style=for-the-badge&labelColor=1a1a2e" />
 </p>
-
 
 <!-- ==================== GLOWING DIVIDER ==================== -->
 
@@ -66,7 +62,6 @@
 </p>
 
 
-
 <!-- ==================== Table of Contents ==================== -->
 
 <div align="center">
@@ -75,12 +70,9 @@
 
 </div>
 
-
 <div align="center">
 <table>
 <tr><td align="left">
-
-
 
 [![1 Overview](https://img.shields.io/badge/1-Overview-FFB800?style=for-the-badge&labelColor=1a1a2e)](#overview)
 <br>
@@ -102,12 +94,9 @@
 <br>
 [![10 Author](https://img.shields.io/badge/10-Author-FFB800?style=for-the-badge&labelColor=1a1a2e)](#author)
 
-
 </td></tr>
 </table>
 </div>
-
-
 
 <!-- ==================== GLOWING DIVIDER ==================== -->
 
@@ -128,13 +117,11 @@
 
 </div>
 
-
 <!-- ==================== GLOWING DIVIDER ==================== -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=1200" width="100%" />
 </p>
-
 
 
 <!-- ==================== Demo ==================== -->
@@ -146,7 +133,6 @@
 <div align="center">
 <i>Real output from one session: a number without a country code is rejected, the safety buffer moves a too-close time ahead, a send is cancelled, two messages are sent to the author's own number (one typed in, one from the CSV file), then the history is viewed and cleared. The first CSV attempt skipped the contact because its number had no <code>+</code>; after the CSV was fixed, the second attempt sent. Phone numbers are replaced with a fake number, and everything else is exactly as it appeared.</i>
 </div>
-
 
 ```
 
@@ -228,14 +214,11 @@ Choose: 5
 </p>
 
 
-
 <!-- ==================== Features ==================== -->
 
 <a id="features"></a>
 
 ![3 Features](https://img.shields.io/badge/3-Features-FFB800?style=for-the-badge&labelColor=1a1a2e)
-
-
 
 <div align="center">
 
@@ -259,14 +242,11 @@ Choose: 5
 </p>
 
 
-
 <!-- ==================== Tech Stack ==================== -->
 
 <a id="tech-stack"></a>
 
 ![4 Tech Stack](https://img.shields.io/badge/4-Tech%20Stack-FFB800?style=for-the-badge&labelColor=1a1a2e)
-
-
 
 <div align="center">
 
@@ -281,14 +261,11 @@ Choose: 5
 
 </div>
 
-
 <!-- ==================== GLOWING DIVIDER ==================== -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=1200" width="100%" />
 </p>
-
-
 
 
 <!-- ==================== Installation ==================== -->
@@ -298,7 +275,6 @@ Choose: 5
 ![5 Installation](https://img.shields.io/badge/5-Installation-FFB800?style=for-the-badge&labelColor=1a1a2e)
 
 <div align="center">
-
 
 **Requirements:** Python 3.x, the `pywhatkit` and `pandas` libraries, a web browser with WhatsApp Web logged in, and an internet connection.
 
@@ -329,15 +305,11 @@ If `python` is not recognised on your system, use `python3 whatsapp_automation.p
 
 > **Note:** `pywhatkit` opens WhatsApp Web in your default browser and types into the active tab. Keep the browser open and do not use the mouse or keyboard while a message is being sent. It works only on your own computer, not on a server.
 
-
-
 <!-- ==================== GLOWING DIVIDER ==================== -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=1200" width="100%" />
 </p>
-
-
 
 
 <!-- ==================== How to Use ==================== -->
@@ -347,7 +319,6 @@ If `python` is not recognised on your system, use `python3 whatsapp_automation.p
 ![6 How to Use](https://img.shields.io/badge/6-How%20to%20Use-FFB800?style=for-the-badge&labelColor=1a1a2e)
 
 <div align="center">
-
 
 | Step | What to do |
 |:----:|:-----------|
@@ -373,7 +344,6 @@ Every number must start with `+` and the country code. A row with a different fo
 
 > **Good to know:** Sending is scheduled for today only. A message is written to the history when the program hands it to WhatsApp Web, which does not confirm delivery.
 
-
 <!-- ==================== GLOWING DIVIDER ==================== -->
 
 <p align="center">
@@ -381,12 +351,9 @@ Every number must start with `+` and the country code. A row with a different fo
 </p>
 
 
-
-
 <!-- ==================== Project Structure ==================== -->
 
 <a id="project-structure"></a>
-
 
 ![7 Project Structure](https://img.shields.io/badge/7-Project%20Structure-FFB800?style=for-the-badge&labelColor=1a1a2e)
 
@@ -411,14 +378,12 @@ WhatsApp-Automation/
 
 ![8 Key Highlights](https://img.shields.io/badge/8-Key%20Highlights-FFB800?style=for-the-badge&labelColor=1a1a2e)
 
-
 - **Safe timing:** a time that is too close, or already past, is moved ahead automatically instead of failing
 - **Confirmation before sending:** the number of messages is shown and nothing is sent without `yes`
 - **Spaced messages:** each contact is scheduled 2 minutes after the previous one, so messages do not collide
 - **Number checks:** only numbers with a `+` country code are accepted, and a bad CSV row is skipped with the contact's name shown
 - **Full log:** every message is saved with its date, time, number and text
 - **Clean inputs:** the contact count, hour and minute are asked again until they are valid
-
 
 <!-- ==================== GLOWING DIVIDER ==================== -->
 
@@ -427,20 +392,17 @@ WhatsApp-Automation/
 </p>
 
 
-
 <!-- ==================== Future Improvements ==================== -->
 
 <a id="future-improvements"></a>
 
 ![9 Future Improvements](https://img.shields.io/badge/9-Future%20Improvements-FFB800?style=for-the-badge&labelColor=1a1a2e)
 
-
 - [ ] Ask for confirmation before clearing the history
 - [ ] Allow scheduling for a later date, not only today
 - [ ] Personalise bulk messages with each contact's name
 - [ ] Reject an empty message
 - [ ] Show a clear message when `contacts.csv` is damaged or cannot be read
-
 
 <!-- ==================== GLOWING DIVIDER ==================== -->
 
@@ -457,7 +419,6 @@ WhatsApp-Automation/
 
 <div align="center">
 
-
 ## Charan Aade
 Python & Data Analysis Developer
 
@@ -467,5 +428,7 @@ Python & Data Analysis Developer
 [![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/charan_aade)
 [![Upwork](https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01ddc7e0a0b3bb9098)
 </div>
+
+
 
 
